@@ -1,40 +1,36 @@
 # Hi, I'm Avishek 👋
 
-### Aspiring Data Analyst | B.Sc. Computer Science & Information Technology
+I'm a B.Sc. Computer Science and Information Technology graduate with an interest in working with data, building software applications, and solving technical problems.
 
-I'm a Computer Science graduate interested in data analytics, data engineering, and building data-driven solutions.
+I enjoy exploring technologies, developing practical projects, and continuously improving my technical skills.
 
-I enjoy exploring datasets, writing SQL queries, performing exploratory data analysis, and creating visualizations that turn raw information into meaningful insights.
+## Technical Skills
 
-### 🛠️ Technical Skills
+- **Programming Languages:** Python, SQL, JavaScript
+- **Data Analysis & Processing:** Pandas, NumPy, Excel
+- **Data Visualization:** Power BI, Matplotlib
+- **Databases:** MySQL, PostgreSQL, MongoDB, SQLite
+- **Web Development:** React.js, Node.js, Express.js
+- **Tools & Platforms:** Git, GitHub, VS Code, Postman
 
-- **Programming:** Python, SQL
-- **Data Analysis:** Pandas, NumPy, Exploratory Data Analysis
-- **Databases:** MySQL, PostgreSQL
-- **Visualization:** Power BI
-- **Tools:** Git, GitHub, VS Code
+## Areas of Interest
 
-### 📊 Featured Projects
+- Data Analytics & Data Engineering
+- Database Management
+- Software Development
+- Quality Assurance & Software Testing
 
-**Nepal Supermarket Sales Analysis**
+## Featured Projects
 
-An end-to-end data analysis project exploring sales trends, store performance, and holiday impacts using Python, MySQL, SQL, and Power BI.
+- **[Supermarket Sales Analysis](https://github.com/aviishek08/Supermarket-Sales-Analysis)** – End-to-end sales analysis using Python, MySQL, SQL, and Power BI.
+- **[Real Estate Intelligence System](https://github.com/aviishek08/Real-Estate-Intelligence-System)** – Real estate data collection, processing, and price analysis using Python and Streamlit.
+- **[LMS](https://github.com/aviishek08/LMS)** – Full-stack library management system with a hybrid machine-learning recommendation engine.
+- **[Yapper](https://github.com/aviishek08/yapper)** – Real-time messaging application built with Flutter and Firebase.
+- **[Tetris Game](https://github.com/aviishek08/tetris-game)** – Classic puzzle game developed using Python and Pygame.
 
-[View Project](https://github.com/aviishek08/Supermarket-Sales-Analysis)
+## Currently Learning
 
-**Real Estate Intelligence System**
+- Advanced SQL and database concepts
+- Data pipelines and ETL processes
+- Software testing and quality assurance
 
-A Python-based real estate project.
-
-[View Project](https://github.com/aviishek08/Real-Estate-Intelligence-System)
-
-### 🎯 Currently Learning
-
-- Advanced SQL and PostgreSQL
-- Data Engineering fundamentals
-- ETL and data pipelines
-- Data analysis and visualization
-
-### 📫 Connect With Me
-
-- GitHub: [@aviishek08](https://github.com/aviishek08)

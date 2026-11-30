@@ -10,7 +10,6 @@ I enjoy exploring technologies, developing practical projects, and continuously 
 - **Data Analysis & Processing:** Pandas, NumPy, Excel
 - **Data Visualization:** Power BI, Matplotlib
 - **Databases:** MySQL, PostgreSQL, MongoDB, SQLite
-- **Web Development:** React.js, Node.js, Express.js
 - **Tools & Platforms:** Git, GitHub, VS Code, Postman
 
 ## Featured Projects

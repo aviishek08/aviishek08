@@ -9,7 +9,7 @@ I enjoy exploring technologies, developing practical projects, and continuously 
 - **Programming Languages:** Python, SQL, JavaScript
 - **Data Analysis & Processing:** Pandas, NumPy, Excel
 - **Data Visualization:** Power BI, Matplotlib
-- **Databases:** MySQL, PostgreSQL, MongoDB, SQLite
+- **Databases:** MySQL, PostgreSQL, MongoDB
 - **Tools & Platforms:** Git, GitHub, VS Code, Postman
 
 ## Featured Projects

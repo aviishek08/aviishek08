@@ -10,6 +10,7 @@ I enjoy exploring technologies, developing practical projects, solving technical
 - **Data Analysis & Processing:** Pandas, NumPy, Excel
 - **Data Visualization:** Power BI, Matplotlib
 - **Databases:** MySQL, PostgreSQL, MongoDB, SQLite
+- **Machine Learning:** Scikit-learn, Classification, Model Evaluation
 - **QA & Software Testing:** Manual Testing, Selenium WebDriver, pytest, Test Case Design, Functional Testing, Bug Reporting
 - **Tools & Platforms:** Git, GitHub, VS Code, Postman
 
@@ -17,40 +18,39 @@ I enjoy exploring technologies, developing practical projects, solving technical
 
 ### 1. [Supermarket Sales Analysis](https://github.com/aviishek08/Supermarket-Sales-Analysis)
 
-End-to-end sales analysis of a Nepal supermarket dataset using Python, MySQL, SQL, and Power BI. Includes data cleaning, exploratory analysis, SQL queries, and an interactive dashboard.
+End-to-end sales analysis of a Nepal supermarket dataset containing 235,000 sales records across 25 stores and 20 departments. Includes data cleaning, exploratory analysis, SQL queries, and an interactive Power BI dashboard.
 
 **Technologies:** Python, Pandas, MySQL, SQL, Power BI
 
 ### 2. [Real Estate Intelligence System](https://github.com/aviishek08/Real-Estate-Intelligence-System)
 
-A real estate data intelligence platform that collects property listings through web scraping, processes and stores data, and provides price analysis through a Streamlit dashboard.
+A real estate data intelligence platform that collects property listings through web scraping, processes and stores property data, and provides insights through an interactive Streamlit dashboard. Demonstrates data collection, transformation, storage, and analysis in an end-to-end application.
 
 **Technologies:** Python, Pandas, SQLite, Streamlit, Web Scraping
 
-### 3. [Selenium Web Automation Testing](https://github.com/aviishek08/Selenium-Web-Automation-Testing)
+### 3. [Credit Default Risk Prediction](https://github.com/aviishek08/credit-default-risk-prediction)
+
+A machine learning project that predicts the likelihood of credit card payment defaults using customer financial and demographic data. Includes data preprocessing, exploratory data analysis, feature engineering, model training, hyperparameter tuning, and cross-validation.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+
+### 4. [Selenium Web Automation Testing](https://github.com/aviishek08/Selenium-Web-Automation-Testing)
 
 A web automation testing project built using Selenium WebDriver and pytest. Automates key e-commerce workflows on the SauceDemo website, including login, product interactions, sorting, cart management, and checkout. Implements the Page Object Model (POM), explicit waits, failure screenshots, and HTML test reports.
 
 **Technologies:** Python, Selenium WebDriver, pytest, Chrome, Git, GitHub
 
-### 4. [E-Commerce Manual QA Testing](https://github.com/aviishek08/E-Commerce-Manual-QA-Testing)
+### 5. [Incremental Data Loading Pipeline](https://github.com/aviishek08/Incremental-Data-Loading-Pipeline)
 
-A manual software testing project focused on validating an e-commerce website's functionality. Includes test case design and execution for login, product sorting, shopping cart, checkout, and order completion, covering positive and negative test scenarios.
+A Python-based ETL pipeline that incrementally loads customer data into PostgreSQL. Implements data cleaning, duplicate handling, change detection, database upserts, and execution logging to efficiently process new and updated records.
 
-**Technologies:** Manual Testing, Test Case Design, Functional Testing, Excel, Git, GitHub
-
-**Test Results:** 25 test cases executed, 25 passed, 0 failed.
-
-### 5. [Library Management System](https://github.com/aviishek08/LMS)
-
-A full-stack library management application featuring book inventory management, authentication, borrowing and fine calculation, and a hybrid machine-learning-based book recommendation engine.
-
-**Technologies:** MongoDB, Express.js, React.js, Node.js, Python, Flask
+**Technologies:** Python, Pandas, PostgreSQL, SQLAlchemy, SQL
 
 ## Areas of Interest
 
 - Data Analytics & Data Engineering
 - Data Processing & ETL
+- Machine Learning
 - Quality Assurance & Software Testing
 - Database Management
 - Software Development
@@ -59,6 +59,7 @@ A full-stack library management application featuring book inventory management,
 
 - Advanced SQL and database concepts
 - Data pipelines and ETL processes
+- Machine learning fundamentals and model evaluation
 - Manual and automated software testing
 - Selenium WebDriver and pytest
 - Improving Python programming skills
